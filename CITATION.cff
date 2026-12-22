@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "clinical-note-eval: Psychiatric Note Extraction Eval & Dose Guardrail"
+version: "0.1.0"
+date-released: "2026-12-22"
+license: "MIT"
+repository-code: "https://github.com/ReforgePsychiatry/clinical-note-eval"
+authors:
+  - family-names: "Dionne"
+    given-names: "Michael R."
+    affiliation: "Reforge Psychiatry LLC"
